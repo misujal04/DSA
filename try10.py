@@ -33,3 +33,18 @@ n2.next = n3
 
 # Display
 ll.display()
+
+
+
+# class LinkedList:
+#     def __init__(self):
+#         self.head = None
+
+#     def display(self):
+#         current = self.head
+
+#         while current is not None:
+#             print(current.data, end=" -> ")
+#             current = current.next
+
+#         print("None")
