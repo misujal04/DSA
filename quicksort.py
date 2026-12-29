@@ -17,7 +17,7 @@ def quick_sort(arr):
             right.append(arr[i])
 
     return quick_sort(left) + [pivot] + quick_sort(right)
-arr=[1,7,8,4,2,5]
+arr=[4,6,2,5,7,9,1,3]
 print(quick_sort(arr))
 
 
